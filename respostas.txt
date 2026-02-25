@@ -1,0 +1,15 @@
+TBL 01 - Computação Móvel
+
+
+
+1 - A coluna 
+
+2 - Os textos: Item 1, Item 2, Item 3
+
+3 - Ele serve pra distribuir os itens de forma que o primeiro item fique colado no inicio e o ultimo item fique colado nas laterais da tela
+
+4 - Ele adiciona espaço nas extremidades externas
+
+5 - Pois a largura pode mudar pra cada tipo de dispositivo, o que afeta diretamente a responsividade do aplicativo
+
+6 - Existe o MediaQuery e algumas outras ferramentas como o Layout Builder, Wrap e Safe Area
